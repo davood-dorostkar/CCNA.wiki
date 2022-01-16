@@ -2,6 +2,40 @@
 1. connect the switch to the computer
 
 2. open a terminal over serial port (with putty)
+## Basic CLI
+Hit `enter` several times to proceed to command line.
+
+> if command line shows a lot of data with `-more-` sign, press `enter` to proceed line by line, or `space` to proceed page by page, or `Q` to ignore extra data.
+
+Simple commands:
+```
+show clock
+```
+```
+show version
+```
+Show available commands:
+```
+show ?
+```
+Add `?` to show extra arguments of the command:
+```
+show clock ?
+```
+You can shorten the commands, until it does not conflict with another command:
+```
+show clock detail
+sh clo de // OK
+sh cl de // ambiguous
+```
+To get out of any config mode:
+```
+exit
+```
+or
+```
+CTRL + Z
+```
 ## Initialization
 ```
 enable
@@ -23,6 +57,11 @@ end
 ## Enter global configuration mode
 ```
 configure t
+```
+> Inside each type of configuration modes, you have not access to global commands, unless you add a `do` keyword
+```
+config terminal
+do show clock
 ```
 ## Set host name
 ```
@@ -56,13 +95,13 @@ exit
 ```
 ## Set password for other ports
 ```
-line con 0 
+line con 0  // for console port
 password PASSWORD
 login
 exit
 ```
 ```
-line aux 0
+line aux 0  // for auxillary port
 password PASSWORD
 login
 exit
