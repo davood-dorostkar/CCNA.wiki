@@ -30,12 +30,35 @@ sh cl de // ambiguous
 ```
 To get out of any config mode:
 ```
-exit
+exit // takes back one level
 ```
 or
 ```
-CTRL + Z
+CTRL + Z // takes back all the way to the global exec level
 ```
+set login banner text:
+```
+banner login #
+enter some text
+#
+```
+show the current configuration data in volatile memory:
+```
+show running-config
+```
+show saved config in non-volatile memory:
+```
+show startup-config
+```
+save the running config:
+```
+copy running-config startup-config
+```
+show list of files/folders in the memory:
+```
+dir
+```
+
 ## Initialization
 ```
 enable
@@ -81,6 +104,31 @@ to show the settings:
 do show int vlan1
 ``` 
 then you can ping the switch from outside
+## Interfaces
+show available interfaces on the switch:
+```
+show ip interface brief
+```
+to configure an interface:
+```
+interface gigabit 0/1 // each interface you want to config
+```
+add description to the interface:
+```
+description SOME TEXT
+```
+set IP address to the interface:
+```
+ip address 192.168.0.1 255.255.255.0
+```
+to shut the interface down:
+```
+shutdown
+```
+to bring the interface up and running:
+```
+no shutdown
+```
 ## Virtual terminal (SSH) setup
 check for number of VTYs:
 ```
@@ -92,6 +140,17 @@ line vty 0 15
 password PASSWORD
 login
 exit
+```
+### Optional
+```
+line vty 0 15
+transport input ssh
+login local
+exit
+
+ip domain-name someaddress.com
+crypyo key generate rsa // give 2048 bits
+ip ssh version 2
 ```
 ## Set password for other ports
 ```
@@ -118,4 +177,8 @@ run service password-encryption
 then you can encrypt each password using method 5:
 ```
 password PASSWORD 5 encrypted-secret
+```
+make a user with certain access level (15 is the highest):
+```
+username ADMIN privilege 15 secret PASS
 ```
