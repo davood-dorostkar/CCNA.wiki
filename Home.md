@@ -81,7 +81,7 @@ vlan database // enter vlan database mode
 vlan <ID>
 end
 ```
-## Enter global configuration mode
+## Global configuration mode
 ```
 configure t
 ```
