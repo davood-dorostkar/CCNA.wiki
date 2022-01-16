@@ -54,6 +54,10 @@ save the running config:
 ```
 copy running-config startup-config
 ```
+or
+```
+copy run start
+```
 show list of files/folders in the memory:
 ```
 dir
