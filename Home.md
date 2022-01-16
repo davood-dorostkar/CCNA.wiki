@@ -186,3 +186,7 @@ make a user with certain access level (15 is the highest):
 ```
 username ADMIN privilege 15 secret PASS
 ```
+## PoE
+```
+show power inline
+```
