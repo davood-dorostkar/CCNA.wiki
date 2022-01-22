@@ -2,6 +2,10 @@
 1. connect the switch to the computer
 
 2. open a terminal over serial port (with putty)
+## Initialization
+```
+enable
+```
 ## Basic CLI
 Hit `enter` several times to proceed to command line.
 
@@ -61,13 +65,6 @@ copy run start
 show list of files/folders in the memory:
 ```
 dir
-```
-
-## Initialization
-```
-enable
-show startup-config
-show running-config
 ```
 ## VLAN
 check for available VLANs:
@@ -153,7 +150,7 @@ login local
 exit
 
 ip domain-name someaddress.com
-crypyo key generate rsa // give 2048 bits
+crypto key generate rsa // give 2048 bits
 ip ssh version 2
 ```
 ## Set password for other ports
