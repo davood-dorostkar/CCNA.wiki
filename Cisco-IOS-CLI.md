@@ -187,3 +187,6 @@ username ADMIN privilege 15 secret PASS
 ```
 show power inline
 ```
+[additional ref](https://networklessons.com/cisco/ccna-routing-switching-icnd1-100-105/introduction-cisco-ios-cli-command-line-interface)
+
+[documentation](https://www.inet.tu-berlin.de/fileadmin/fg234_teaching/cisco_overview.pdf)
